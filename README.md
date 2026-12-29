@@ -26,6 +26,7 @@ A curated list of iPhone and iPad apps that help students study, stay focused, p
 - [Forest](https://apps.apple.com/app/id866450515) - Focus timer that gamifies staying off your phone.
 - [LockHour Pro](https://apps.apple.com/app/id6780107485) - Hard-block distracting apps for timed study sessions via Apple Screen Time; pay-once. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/lockhour.html)
 - [Mochi](https://apps.apple.com/app/id6785004775) - Cute, simple checklist for assignments and deadlines; free base, one-time unlock. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/mochi.html)
+- [NoMo](https://apps.apple.com/app/id6755971896) - Study timer that blocks chosen apps during a session via Apple Screen Time; free base, optional subscription or one-time unlock.
 
 ## Exams & Career
 
